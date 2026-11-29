@@ -146,7 +146,12 @@ Inside **MSNS-DEV**, I maintain production applications and an ecosystem of **9 
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Working across **Syncbay**, **MSNS-DEV**, and open-source templates
+- 🏷️ Released [v1.0.0](https://github.com/MSNS-DEV/pk47bet/releases/tag/v1.0.0) in [MSNS-DEV/pk47bet](https://github.com/MSNS-DEV/pk47bet)
+- 🏷️ Released [v1.0.0](https://github.com/MSNS-DEV/dub/releases/tag/v1.0.0) in [MSNS-DEV/dub](https://github.com/MSNS-DEV/dub)
+- 🏷️ Released [v1.4.6](https://github.com/MSNS-DEV/msns-build/releases/tag/v1.4.6) in [MSNS-DEV/msns-build](https://github.com/MSNS-DEV/msns-build)
+- 🏷️ Released [v1.0.0](https://github.com/MSNS-DEV/portfolio-zare/releases/tag/v1.0.0) in [MSNS-DEV/portfolio-zare](https://github.com/MSNS-DEV/portfolio-zare)
+- 🏷️ Released [v1.0.0](https://github.com/MSNS-DEV/quotecouture/releases/tag/v1.0.0) in [MSNS-DEV/quotecouture](https://github.com/MSNS-DEV/quotecouture)
+- 🏷️ Released [v1.0.0](https://github.com/MSNS-DEV/emochipk/releases/tag/v1.0.0) in [MSNS-DEV/emochipk](https://github.com/MSNS-DEV/emochipk)
 <!--END_SECTION:activity-->
 
 ---
