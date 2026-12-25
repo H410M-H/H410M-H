@@ -11,7 +11,6 @@ Founder & Lead Architect at [**MSNS-DEV**](https://github.com/MSNS-DEV) — desi
 [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--msns.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-msns.vercel.app)
 [![Syncbay](https://img.shields.io/badge/Cloud_PaaS-syncbay.app-0ea5e9?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.syncbay.app)
 [![Organization](https://img.shields.io/badge/Org-MSNS--DEV-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MSNS-DEV)
-[![Email](https://img.shields.io/badge/Contact-hassaanazam7@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassaanazam7@gmail.com)
 
 <br />
 
@@ -32,7 +31,7 @@ Founder & Lead Architect at [**MSNS-DEV**](https://github.com/MSNS-DEV) — desi
         <img src="https://raw.githubusercontent.com/H410M-H/syncbay/main/public/og-image.png" alt="Syncbay Hybrid Compute PaaS" />
       </a>
       <h4>☁️ <a href="https://github.com/H410M-H/syncbay">Syncbay — Hybrid Compute PaaS</a></h4>
-      <p>Railway/Vercel-class PaaS built on Next.js 16, tRPC 11, Prisma, Docker/Nixpacks runner daemons, interactive web shell, SQL studio, and Cloudflare Tunnels. <a href="https://www.syncbay.app"><strong>syncbay.app →</strong></a></p>
+      <p>Railway/Vercel-class PaaS built on Next.js 15, tRPC 11, Prisma, Docker/Nixpacks runner daemons, interactive web shell, SQL studio, and Cloudflare Tunnels. <a href="https://www.syncbay.app"><strong>syncbay.app →</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/H410M-H/msns-build">
