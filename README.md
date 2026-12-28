@@ -70,7 +70,7 @@ Founder & Lead Architect at [**MSNS-DEV**](https://github.com/MSNS-DEV) — desi
         <img src="https://raw.githubusercontent.com/H410M-H/portfolio/master/docs/screenshots/portfolio-home.png" alt="3D Developer Portfolio" />
       </a>
       <h4>🌐 <a href="https://github.com/H410M-H/portfolio">3D Full-Stack Developer Portfolio</a></h4>
-      <p>Interactive 3D developer portfolio powered by Next.js 16, Three.js / React Three Fiber, Framer Motion, and shadcn/ui. <a href="https://portfolio-msns.vercel.app"><strong>portfolio-msns.vercel.app →</strong></a></p>
+      <p>Interactive 3D developer portfolio powered by Next.js 16, Three.js / React Three Fiber, Framer Motion, and shadcn/ui. <a href="https://web-production.syncbay.app"><strong>portfolio-msns.vercel.app →</strong></a></p>
     </td>
   </tr>
 </table>
